@@ -1,5 +1,6 @@
-# [Juego de la serpiente]
-## Explicación del código de la serpiente:
+# [JUEGO DE LA SERPIENTE]
+
+##[EXPLICACION DEL CODIGO]:
 Este programa utiliza las librerías :stdio.h donde se da las funciones básicas de c y la librería string.h que nos ayudara a trabajar con cadenas de caracteres de una forma mas fácil y simple.
 
 
