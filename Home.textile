@@ -42,7 +42,7 @@ A continuación vamos a explicar el funcionamiento de cada función:
 -La función **intro_campo** nos servirá para crear el campo de juego que posteriormente esta función será llamada en la función inicio  para inicializar el campo.
 
 -La función **intro_datos** nos servirá para  introducir los datos en el campo de la matriz.
-
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/Captura.PNG!
 -La función **draw** nos servirá para posteriormente ejecutar la función **loop**.
 
 -La función **input** nos servirá para programar la muerte de la serpiente, pará comprobar si nos hemos comido la fruta o no y para  programar con que teclas se moverá la serpiente en nuestro caso será con la a,w,s,d.
