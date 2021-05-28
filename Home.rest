@@ -14,7 +14,7 @@ Vamos a poner todos los prototipo de las funciones para posteriormente programar
 
 
 Dentro de la función main()
- programaremos un bucle switch-case con 4 opciones:
+ programaremos un menu con  bucle switch-case que tendra 4 opciones:
 1)la primera opción permitirá empezar a jugar al juego
 2)la segunda opción permitirá salir del juego
 3)la tercera opción es la de ayuda que ayudara al jugador a comprender las dinámicas del juego y los controles de este
