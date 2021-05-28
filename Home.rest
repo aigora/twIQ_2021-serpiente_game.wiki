@@ -20,6 +20,8 @@ Dentro de la función main()
 4)la cuarta opción es la de acerca de que donde el jugador podrá ver quienes son los creadores de este juego
 
 
+A continuación vamos a explicar el funcionamiento de cada función:
+
 
 
 
