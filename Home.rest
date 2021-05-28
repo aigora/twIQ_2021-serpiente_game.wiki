@@ -11,6 +11,21 @@ A continuación de definir las constantes definimos nuestras estructuras : La pr
 
 
 Vamos a poner todos los prototipo de las funciones para posteriormente programarlas:
+void inicio(int *lon, char campo[V][H]);//Inicia todos los elementos
+
+void Intro_Campo(char campo[V][H]);//Dibuja el campo de juego
+
+void Intro_Datos(char campo[V][H], int lon);//Introduce los datos en la matriz del campo (serpiente y fruta)
+
+void input(char campo[V][H], int *lon, int *muerto);//Programa
+
+void update(char campo[V][H],int lon);//Borra los datos de la matriz campo y los reescribe
+
+void Intro_Datos2(char campo[V][H], int lon);//Movimiento de la serpiente
+
+void loop (char campo[V][H], int lon);//Ejecuta draw, input y update
+
+char menu(void);//ejecutaria el menu si se tuviera que usar mas veces para no repetir el codigo del menu
 
 
 Dentro de la función main()
@@ -22,6 +37,28 @@ Dentro de la función main()
 
 
 A continuación vamos a explicar el funcionamiento de cada función:
+-La función **inicio**,esta función nos servirá para inicializar el tamaño de la serpiente, la localización random de la fruta y el campo de juego.
+
+-La función **intro_campo** nos servirá para crear el campo de juego que posteriormente esta función será llamada en la función inicio  para inicializar el campo.
+
+-La función **intro_datos** nos servirá para  introducir los datos en el campo de la matriz.
+
+-La función **draw** nos servirá para posteriormente ejecutar la función **loop**.
+
+-La función **input** nos servirá para programar la muerte de la serpiente, pará comprobar si nos hemos comido la fruta o no y para  programar con que teclas se moverá la serpiente en nuestro caso será con la a,w,s,d.
+
+-La función **update** nos servirá  para borrar los datos de la matriz y poner unos nuevos. 
+
+-La función **Intro_Datos2** nos servirá  para que el cuerpo de la serpiente vaya siguiendo a la cabeza.
+
+-Por ultimo en  la función **loop**  hace llamada a la función **input** y a la función **draw**.
+
+
+También, en este programa hemos desarrollado un fichero que lo que hace principalmente que cuando mueres y te muestra la puntuación máxima  la guarda en un fichero.
+
+
+
+
 
 
 
