@@ -37,25 +37,26 @@ Dentro de la función main()
 !https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/menu.PNG!
 
 A continuación vamos a explicar el funcionamiento de cada función:
--La función **inicio**,esta función nos servirá para inicializar el tamaño de la serpiente, la localización random de la fruta y el campo de juego.
-
--La función **intro_campo** nos servirá para crear el campo de juego que posteriormente esta función será llamada en la función inicio  para inicializar el campo.
-
--La función **intro_datos** nos servirá para  introducir los datos en el campo de la matriz.
+-La función **inicio**,esta función nos servirá para inicializar el tamaño de la serpiente, la localización random de la fruta y el campo de juego:
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/inicio_funcion.PNG!
+-La función **intro_campo** nos servirá para crear el campo de juego que posteriormente esta función será llamada en la función inicio  para inicializar el campo:
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/intro_campo.PNG!
+-La función **intro_datos** nos servirá para  introducir los datos en el campo de la matriz:
 !https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/Captura.PNG!
--La función **draw** nos servirá para posteriormente ejecutar la función **loop**.
-
+-La función **draw** nos servirá para posteriormente ejecutar la función **loop**:
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/draw.PNG!
 -La función **input** nos servirá para programar la muerte de la serpiente, pará comprobar si nos hemos comido la fruta o no y para  programar con que teclas se moverá la serpiente en nuestro caso será con la a,w,s,d.
 
--La función **update** nos servirá  para borrar los datos de la matriz y poner unos nuevos. 
-
--La función **Intro_Datos2** nos servirá  para que el cuerpo de la serpiente vaya siguiendo a la cabeza.
-
--Por ultimo en  la función **loop**  hace llamada a la función **input** y a la función **draw**.
-
+-La función **update** nos servirá  para borrar los datos de la matriz y poner unos nuevos: 
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/update.PNG!
+-La función **Intro_Datos2** nos servirá  para que el cuerpo de la serpiente vaya siguiendo a la cabeza:
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/intro_datos2.PNG!
+-Por ultimo en  la función **loop**  hace llamada a la función **input** y a la función **draw**:
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/loop.PNG!
 
 También, en este programa hemos desarrollado un fichero que lo que hace principalmente que cuando mueres y te muestra la puntuación máxima  la guarda en un fichero.
-
+Asi se vera nuestro juego:
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/juego.PNG!
 
 
 
