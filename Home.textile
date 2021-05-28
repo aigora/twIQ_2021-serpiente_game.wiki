@@ -34,7 +34,7 @@ Dentro de la función main()
 2)la segunda opción permitirá salir del juego
 3)la tercera opción es la de ayuda que ayudara al jugador a comprender las dinámicas del juego y los controles de este
 4)la cuarta opción es la de acerca de que donde el jugador podrá ver quienes son los creadores de este juego
-
+!https://github.com/aigora/twIQ_2021-serpiente_game/blob/master/imagenes%20para%20e%C3%B1%20trabajo/menu.PNG!
 
 A continuación vamos a explicar el funcionamiento de cada función:
 -La función **inicio**,esta función nos servirá para inicializar el tamaño de la serpiente, la localización random de la fruta y el campo de juego.
